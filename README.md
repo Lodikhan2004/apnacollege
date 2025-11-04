@@ -1,4 +1,4 @@
 # apnacollege
 apnacollege
 <br>
-author lodi mohammed afzal khan
+author lodi mohammed 
